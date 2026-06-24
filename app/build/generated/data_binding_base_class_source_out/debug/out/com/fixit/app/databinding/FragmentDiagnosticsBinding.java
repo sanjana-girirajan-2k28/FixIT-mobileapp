@@ -4,10 +4,10 @@ package com.fixit.app.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.TextView;
+import android.widget.LinearLayout;
+import android.widget.ScrollView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.fixit.app.R;
@@ -17,55 +17,20 @@ import java.lang.String;
 
 public final class FragmentDiagnosticsBinding implements ViewBinding {
   @NonNull
-  private final SwipeRefreshLayout rootView;
+  private final ScrollView rootView;
 
   @NonNull
-  public final ItemDiagBinding rowBattery;
+  public final LinearLayout categoryList;
 
-  @NonNull
-  public final ItemDiagBinding rowDevice;
-
-  @NonNull
-  public final ItemDiagBinding rowNetwork;
-
-  @NonNull
-  public final ItemDiagBinding rowOs;
-
-  @NonNull
-  public final SwipeRefreshLayout swipe;
-
-  @NonNull
-  public final TextView tvBattery;
-
-  @NonNull
-  public final TextView tvDevice;
-
-  @NonNull
-  public final TextView tvNetwork;
-
-  @NonNull
-  public final TextView tvOs;
-
-  private FragmentDiagnosticsBinding(@NonNull SwipeRefreshLayout rootView,
-      @NonNull ItemDiagBinding rowBattery, @NonNull ItemDiagBinding rowDevice,
-      @NonNull ItemDiagBinding rowNetwork, @NonNull ItemDiagBinding rowOs,
-      @NonNull SwipeRefreshLayout swipe, @NonNull TextView tvBattery, @NonNull TextView tvDevice,
-      @NonNull TextView tvNetwork, @NonNull TextView tvOs) {
+  private FragmentDiagnosticsBinding(@NonNull ScrollView rootView,
+      @NonNull LinearLayout categoryList) {
     this.rootView = rootView;
-    this.rowBattery = rowBattery;
-    this.rowDevice = rowDevice;
-    this.rowNetwork = rowNetwork;
-    this.rowOs = rowOs;
-    this.swipe = swipe;
-    this.tvBattery = tvBattery;
-    this.tvDevice = tvDevice;
-    this.tvNetwork = tvNetwork;
-    this.tvOs = tvOs;
+    this.categoryList = categoryList;
   }
 
   @Override
   @NonNull
-  public SwipeRefreshLayout getRoot() {
+  public ScrollView getRoot() {
     return rootView;
   }
 
@@ -90,63 +55,13 @@ public final class FragmentDiagnosticsBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
-      id = R.id.rowBattery;
-      View rowBattery = ViewBindings.findChildViewById(rootView, id);
-      if (rowBattery == null) {
-        break missingId;
-      }
-      ItemDiagBinding binding_rowBattery = ItemDiagBinding.bind(rowBattery);
-
-      id = R.id.rowDevice;
-      View rowDevice = ViewBindings.findChildViewById(rootView, id);
-      if (rowDevice == null) {
-        break missingId;
-      }
-      ItemDiagBinding binding_rowDevice = ItemDiagBinding.bind(rowDevice);
-
-      id = R.id.rowNetwork;
-      View rowNetwork = ViewBindings.findChildViewById(rootView, id);
-      if (rowNetwork == null) {
-        break missingId;
-      }
-      ItemDiagBinding binding_rowNetwork = ItemDiagBinding.bind(rowNetwork);
-
-      id = R.id.rowOs;
-      View rowOs = ViewBindings.findChildViewById(rootView, id);
-      if (rowOs == null) {
-        break missingId;
-      }
-      ItemDiagBinding binding_rowOs = ItemDiagBinding.bind(rowOs);
-
-      SwipeRefreshLayout swipe = (SwipeRefreshLayout) rootView;
-
-      id = R.id.tvBattery;
-      TextView tvBattery = ViewBindings.findChildViewById(rootView, id);
-      if (tvBattery == null) {
+      id = R.id.categoryList;
+      LinearLayout categoryList = ViewBindings.findChildViewById(rootView, id);
+      if (categoryList == null) {
         break missingId;
       }
 
-      id = R.id.tvDevice;
-      TextView tvDevice = ViewBindings.findChildViewById(rootView, id);
-      if (tvDevice == null) {
-        break missingId;
-      }
-
-      id = R.id.tvNetwork;
-      TextView tvNetwork = ViewBindings.findChildViewById(rootView, id);
-      if (tvNetwork == null) {
-        break missingId;
-      }
-
-      id = R.id.tvOs;
-      TextView tvOs = ViewBindings.findChildViewById(rootView, id);
-      if (tvOs == null) {
-        break missingId;
-      }
-
-      return new FragmentDiagnosticsBinding((SwipeRefreshLayout) rootView, binding_rowBattery,
-          binding_rowDevice, binding_rowNetwork, binding_rowOs, swipe, tvBattery, tvDevice,
-          tvNetwork, tvOs);
+      return new FragmentDiagnosticsBinding((ScrollView) rootView, categoryList);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

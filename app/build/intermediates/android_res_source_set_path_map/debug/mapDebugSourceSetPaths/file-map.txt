@@ -1,0 +1,9 @@
+com.fixit.app-pngs-0 C:\mad\FixIT-mobileapp\app\build\generated\res\pngs\debug
+com.fixit.app-res-1 C:\mad\FixIT-mobileapp\app\build\generated\res\processDebugGoogleServices
+com.fixit.app-resValues-2 C:\mad\FixIT-mobileapp\app\build\generated\res\resValues\debug
+com.fixit.app-updated_navigation_xml-3 C:\mad\FixIT-mobileapp\app\build\generated\updated_navigation_xml\debug
+com.fixit.app-packageDebugResources-4 C:\mad\FixIT-mobileapp\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.fixit.app-packageDebugResources-5 C:\mad\FixIT-mobileapp\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.fixit.app-debug-6 C:\mad\FixIT-mobileapp\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.fixit.app-debug-7 C:\mad\FixIT-mobileapp\app\src\debug\res
+com.fixit.app-main-8 C:\mad\FixIT-mobileapp\app\src\main\res

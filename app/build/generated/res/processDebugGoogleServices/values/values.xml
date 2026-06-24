@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="gcm_defaultSenderId" translatable="false">000000000000</string>
-    <string name="google_api_key" translatable="false">AIzaSyA-PLACEHOLDER-REPLACE-WITH-REAL-KEY</string>
-    <string name="google_app_id" translatable="false">1:000000000000:android:0000000000000000000000</string>
-    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyA-PLACEHOLDER-REPLACE-WITH-REAL-KEY</string>
-    <string name="google_storage_bucket" translatable="false">fixit-placeholder.appspot.com</string>
-    <string name="project_id" translatable="false">fixit-placeholder</string>
+    <string name="gcm_defaultSenderId" translatable="false">318460893089</string>
+    <string name="google_api_key" translatable="false">AIzaSyCwBSbJahUwb0KF-T7r1wvga_5xQcJYM_U</string>
+    <string name="google_app_id" translatable="false">1:318460893089:android:7f9c47d43a2df9641e5de0</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCwBSbJahUwb0KF-T7r1wvga_5xQcJYM_U</string>
+    <string name="google_storage_bucket" translatable="false">fixit-mobileapp.firebasestorage.app</string>
+    <string name="project_id" translatable="false">fixit-mobileapp</string>
 </resources>

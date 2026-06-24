@@ -1,218 +1,242 @@
 [
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\drawable_ic_printer.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\drawable\\ic_printer.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\activity_login.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_activity_issue.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\activity_issue.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\drawable_bg_pill.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\drawable\\bg_pill.xml"
+        "merged": "com.fixit.app-debug-53:/layout_fragment_diagnostic_runner.xml.flat",
+        "source": "com.fixit.app-main-55:/layout/fragment_diagnostic_runner.xml"
     },
     {
-        "merged": "com.fixit.app-debug-53:/mipmap-xhdpi_ic_launcher.webp.flat",
-        "source": "com.fixit.app-main-55:/mipmap-xhdpi/ic_launcher.webp"
+        "merged": "com.fixit.app-debug-53:/layout_fragment_diagnostics.xml.flat",
+        "source": "com.fixit.app-main-55:/layout/fragment_diagnostics.xml"
     },
     {
-        "merged": "com.fixit.app-debug-53:/mipmap-xhdpi_ic_launcher_round.webp.flat",
-        "source": "com.fixit.app-main-55:/mipmap-xhdpi/ic_launcher_round.webp"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_item_step.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\item_step.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_activity_category.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\activity_category.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_item_shortcut_row.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\item_shortcut_row.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\drawable_ic_phone.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\drawable\\ic_phone.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_fragment_faq.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\fragment_faq.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\menu_bottom_nav.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\menu\\bottom_nav.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\mipmap-xxxhdpi\\ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_item_step.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\item_step.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_ic_phone.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\ic_phone.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_item_issue.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\item_issue.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_item_faq.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\item_faq.xml"
     },
     {
-        "merged": "com.fixit.app-debug-53:/mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "com.fixit.app-main-55:/mipmap-anydpi-v26/ic_launcher.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_ic_shield.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\ic_shield.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_item_shortcut_group.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\item_shortcut_group.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\mipmap-anydpi-v26\\ic_launcher.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\drawable_bg_card.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\drawable\\bg_card.xml"
+        "merged": "com.fixit.app-debug-53:/layout_fragment_problem_list.xml.flat",
+        "source": "com.fixit.app-main-55:/layout/fragment_problem_list.xml"
     },
     {
-        "merged": "com.fixit.app-debug-53:/mipmap-hdpi_ic_launcher_round.webp.flat",
-        "source": "com.fixit.app-main-55:/mipmap-hdpi/ic_launcher_round.webp"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\fragment_home.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\drawable_ic_chevron.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\drawable\\ic_chevron.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_activity_shortcuts.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\activity_shortcuts.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\drawable_bg_kbd.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\drawable\\bg_kbd.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_ic_mail.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\ic_mail.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\drawable_ic_shield.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\drawable\\ic_shield.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_activity_category.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\activity_category.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\drawable_ic_inbox.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\drawable\\ic_inbox.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_bg_kbd.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\bg_kbd.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_item_shortcut_row.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\item_shortcut_row.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_ic_wifi.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\ic_wifi.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_activity_login.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\activity_login.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\mipmap-xhdpi\\ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_item_admin_ticket.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\item_admin_ticket.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_item_issue.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\item_issue.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\drawable_ic_lock.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\drawable\\ic_lock.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\mipmap-xhdpi\\ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_fragment_tickets.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\fragment_tickets.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\mipmap-hdpi\\ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\drawable_ic_user.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\drawable\\ic_user.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_bg_pill.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\bg_pill.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_item_faq.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\item_faq.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_ic_help.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\ic_help.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_activity_admin.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\activity_admin.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_ic_keyboard.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\ic_keyboard.xml"
     },
     {
-        "merged": "com.fixit.app-debug-53:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
-        "source": "com.fixit.app-main-55:/mipmap-anydpi-v26/ic_launcher_round.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_item_shortcut_group.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\item_shortcut_group.xml"
     },
     {
-        "merged": "com.fixit.app-debug-53:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
-        "source": "com.fixit.app-main-55:/mipmap-xxhdpi/ic_launcher_round.webp"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_item_ticket.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\item_ticket.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_activity_new_ticket.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\activity_new_ticket.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_ic_back.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\ic_back.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\drawable_ic_cloud.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\drawable\\ic_cloud.xml"
+        "merged": "com.fixit.app-debug-53:/layout_item_result.xml.flat",
+        "source": "com.fixit.app-main-55:/layout/item_result.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_item_diag.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\item_diag.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\mipmap-hdpi\\ic_launcher_round.webp"
     },
     {
-        "merged": "com.fixit.app-debug-53:/mipmap-mdpi_ic_launcher_round.webp.flat",
-        "source": "com.fixit.app-main-55:/mipmap-mdpi/ic_launcher_round.webp"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\menu_bottom_nav.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\menu\\bottom_nav.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\drawable_ic_back.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\drawable\\ic_back.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_card_background.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\card_background.xml"
     },
     {
-        "merged": "com.fixit.app-debug-53:/mipmap-hdpi_ic_launcher.webp.flat",
-        "source": "com.fixit.app-main-55:/mipmap-hdpi/ic_launcher.webp"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_activity_admin.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\activity_admin.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_item_ticket.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\item_ticket.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_item_admin_ticket.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\item_admin_ticket.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\drawable_ic_wifi.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\drawable\\ic_wifi.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_ic_inbox.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\ic_inbox.xml"
     },
     {
-        "merged": "com.fixit.app-debug-53:/drawable_ic_launcher_foreground.xml.flat",
-        "source": "com.fixit.app-main-55:/drawable/ic_launcher_foreground.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_ic_chevron.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\ic_chevron.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\drawable_bg_icon_circle.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\drawable\\bg_icon_circle.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_ic_cloud.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\ic_cloud.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_item_category.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\item_category.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_ic_user.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\ic_user.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_activity_main.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\activity_main.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_activity_new_ticket.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\activity_new_ticket.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_fragment_diagnostics.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\fragment_diagnostics.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\fragment_profile.xml"
     },
     {
-        "merged": "com.fixit.app-debug-53:/mipmap-xxhdpi_ic_launcher.webp.flat",
-        "source": "com.fixit.app-main-55:/mipmap-xxhdpi/ic_launcher.webp"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_ic_activity.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\ic_activity.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\drawable_ic_keyboard.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\drawable\\ic_keyboard.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\ic_home.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\drawable_ic_help.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\drawable\\ic_help.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_fragment_faq.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\fragment_faq.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_item_diag.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\item_diag.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_fragment_home.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\fragment_home.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_fragment_tickets.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\fragment_tickets.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\drawable_ic_activity.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\drawable\\ic_activity.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_item_category.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\item_category.xml"
     },
     {
-        "merged": "com.fixit.app-debug-53:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
-        "source": "com.fixit.app-main-55:/mipmap-xxxhdpi/ic_launcher_round.webp"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_fragment_diagnostics.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\fragment_diagnostics.xml"
     },
     {
-        "merged": "com.fixit.app-debug-53:/mipmap-mdpi_ic_launcher.webp.flat",
-        "source": "com.fixit.app-main-55:/mipmap-mdpi/ic_launcher.webp"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\activity_main.xml"
     },
     {
-        "merged": "com.fixit.app-debug-53:/mipmap-xxxhdpi_ic_launcher.webp.flat",
-        "source": "com.fixit.app-main-55:/mipmap-xxxhdpi/ic_launcher.webp"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\ic_launcher_foreground.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\drawable_ic_mail.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\drawable\\ic_mail.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\layout_activity_issue.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\activity_issue.xml"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_fragment_profile.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\fragment_profile.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\mipmap-mdpi\\ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\layout_activity_shortcuts.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\layout\\activity_shortcuts.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\mipmap-mdpi\\ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-debug-53:\\drawable_ic_home.xml.flat",
-        "source": "C:\\Users\\GIRIRAJAN\\.gradle\\daemon\\8.13\\com.fixit.app-main-55:\\drawable\\ic_home.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_ic_printer.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\ic_printer.xml"
+    },
+    {
+        "merged": "com.fixit.app-debug-53:/layout_item_problem.xml.flat",
+        "source": "com.fixit.app-main-55:/layout/item_problem.xml"
+    },
+    {
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-debug-53:\\drawable_bg_icon_circle.xml.flat",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\drawable\\bg_icon_circle.xml"
     }
 ]

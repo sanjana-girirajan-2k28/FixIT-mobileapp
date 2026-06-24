@@ -2,7 +2,6 @@ package com.fixit.app;
 
 import android.os.Bundle;
 import android.text.TextUtils;
-import android.view.View;
 import android.widget.ArrayAdapter;
 import android.widget.Toast;
 
@@ -24,12 +23,16 @@ public class NewTicketActivity extends AppCompatActivity {
     public static final String EXTRA_CATEGORY = "category";
 
     private ActivityNewTicketBinding b;
+    private FirebaseFirestore db;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         b = ActivityNewTicketBinding.inflate(getLayoutInflater());
         setContentView(b.getRoot());
+
+        // Initialize Firestore
+        db = FirebaseFirestore.getInstance();
 
         b.toolbar.setNavigationOnClickListener(v -> finish());
 
@@ -66,15 +69,25 @@ public class NewTicketActivity extends AppCompatActivity {
             return;
         }
         b.btnSubmit.setEnabled(false);
+
+        // Create Ticket object
         Ticket t = new Ticket(uid,
                 b.spinnerCategory.getSelectedItem().toString(),
-                issue, desc,
+                issue,
+                desc,
                 b.spinnerDevice.getSelectedItem().toString());
-        FirebaseFirestore.getInstance().collection("tickets")
+
+        // Save to Firestore
+        // Save to Firestore
+        db.collection("tickets")
                 .add(t)
                 .addOnSuccessListener(ref -> {
-                    Toast.makeText(this, "Ticket submitted", Toast.LENGTH_SHORT).show();
-                    finish();
+                    // Fix: save the auto-generated document ID back into the document
+                    ref.update("id", ref.getId())
+                            .addOnSuccessListener(unused -> {
+                                Toast.makeText(this, "Ticket submitted", Toast.LENGTH_SHORT).show();
+                                finish();
+                            });
                 })
                 .addOnFailureListener(e -> {
                     b.btnSubmit.setEnabled(true);

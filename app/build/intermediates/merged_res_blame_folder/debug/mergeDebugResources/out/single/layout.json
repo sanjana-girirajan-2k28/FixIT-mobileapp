@@ -1,86 +1,106 @@
 [
     {
-        "merged": "com.fixit.app-mergeDebugResources-52:/layout/activity_login.xml",
-        "source": "com.fixit.app-main-55:/layout/activity_login.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\item_faq.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\item_faq.xml"
     },
     {
-        "merged": "com.fixit.app-mergeDebugResources-52:/layout/item_faq.xml",
-        "source": "com.fixit.app-main-55:/layout/item_faq.xml"
+        "merged": "com.fixit.app-mergeDebugResources-52:/layout/fragment_diagnostic_runner.xml",
+        "source": "com.fixit.app-main-55:/layout/fragment_diagnostic_runner.xml"
     },
     {
-        "merged": "com.fixit.app-mergeDebugResources-52:/layout/item_admin_ticket.xml",
-        "source": "com.fixit.app-main-55:/layout/item_admin_ticket.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\fragment_diagnostics.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\fragment_diagnostics.xml"
     },
     {
-        "merged": "com.fixit.app-mergeDebugResources-52:/layout/item_shortcut_row.xml",
-        "source": "com.fixit.app-main-55:/layout/item_shortcut_row.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\item_admin_ticket.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\item_admin_ticket.xml"
+    },
+    {
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\item_shortcut_group.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\item_shortcut_group.xml"
+    },
+    {
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "com.fixit.app-mergeDebugResources-52:/layout/fragment_problem_list.xml",
+        "source": "com.fixit.app-main-55:/layout/fragment_problem_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\item_step.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\item_step.xml"
+    },
+    {
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\fragment_faq.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\fragment_faq.xml"
+    },
+    {
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\item_shortcut_row.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\item_shortcut_row.xml"
+    },
+    {
+        "merged": "com.fixit.app-mergeDebugResources-52:/layout/item_result.xml",
+        "source": "com.fixit.app-main-55:/layout/item_result.xml"
+    },
+    {
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\item_category.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\item_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\activity_shortcuts.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\activity_shortcuts.xml"
+    },
+    {
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\activity_category.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\activity_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\activity_admin.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\activity_admin.xml"
+    },
+    {
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\item_ticket.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\item_ticket.xml"
+    },
+    {
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\activity_new_ticket.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\activity_new_ticket.xml"
+    },
+    {
+        "merged": "com.fixit.app-mergeDebugResources-52:/layout/item_problem.xml",
+        "source": "com.fixit.app-main-55:/layout/item_problem.xml"
     },
     {
         "merged": "com.fixit.app-mergeDebugResources-52:/layout/fragment_diagnostics.xml",
         "source": "com.fixit.app-main-55:/layout/fragment_diagnostics.xml"
     },
     {
-        "merged": "com.fixit.app-mergeDebugResources-52:/layout/fragment_faq.xml",
-        "source": "com.fixit.app-main-55:/layout/fragment_faq.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\item_issue.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\item_issue.xml"
     },
     {
-        "merged": "com.fixit.app-mergeDebugResources-52:/layout/fragment_tickets.xml",
-        "source": "com.fixit.app-main-55:/layout/fragment_tickets.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\activity_issue.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\activity_issue.xml"
     },
     {
-        "merged": "com.fixit.app-mergeDebugResources-52:/layout/activity_new_ticket.xml",
-        "source": "com.fixit.app-main-55:/layout/activity_new_ticket.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\item_diag.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\item_diag.xml"
     },
     {
-        "merged": "com.fixit.app-mergeDebugResources-52:/layout/activity_issue.xml",
-        "source": "com.fixit.app-main-55:/layout/activity_issue.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\fragment_tickets.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\fragment_tickets.xml"
     },
     {
-        "merged": "com.fixit.app-mergeDebugResources-52:/layout/activity_main.xml",
-        "source": "com.fixit.app-main-55:/layout/activity_main.xml"
-    },
-    {
-        "merged": "com.fixit.app-mergeDebugResources-52:/layout/item_category.xml",
-        "source": "com.fixit.app-main-55:/layout/item_category.xml"
-    },
-    {
-        "merged": "com.fixit.app-mergeDebugResources-52:/layout/item_step.xml",
-        "source": "com.fixit.app-main-55:/layout/item_step.xml"
-    },
-    {
-        "merged": "com.fixit.app-mergeDebugResources-52:/layout/item_shortcut_group.xml",
-        "source": "com.fixit.app-main-55:/layout/item_shortcut_group.xml"
-    },
-    {
-        "merged": "com.fixit.app-mergeDebugResources-52:/layout/activity_shortcuts.xml",
-        "source": "com.fixit.app-main-55:/layout/activity_shortcuts.xml"
-    },
-    {
-        "merged": "com.fixit.app-mergeDebugResources-52:/layout/activity_admin.xml",
-        "source": "com.fixit.app-main-55:/layout/activity_admin.xml"
-    },
-    {
-        "merged": "com.fixit.app-mergeDebugResources-52:/layout/item_ticket.xml",
-        "source": "com.fixit.app-main-55:/layout/item_ticket.xml"
-    },
-    {
-        "merged": "com.fixit.app-mergeDebugResources-52:/layout/item_issue.xml",
-        "source": "com.fixit.app-main-55:/layout/item_issue.xml"
-    },
-    {
-        "merged": "com.fixit.app-mergeDebugResources-52:/layout/activity_category.xml",
-        "source": "com.fixit.app-main-55:/layout/activity_category.xml"
-    },
-    {
-        "merged": "com.fixit.app-mergeDebugResources-52:/layout/fragment_home.xml",
-        "source": "com.fixit.app-main-55:/layout/fragment_home.xml"
-    },
-    {
-        "merged": "com.fixit.app-mergeDebugResources-52:/layout/fragment_profile.xml",
-        "source": "com.fixit.app-main-55:/layout/fragment_profile.xml"
-    },
-    {
-        "merged": "com.fixit.app-mergeDebugResources-52:/layout/item_diag.xml",
-        "source": "com.fixit.app-main-55:/layout/item_diag.xml"
+        "merged": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-mergeDebugResources-52:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\shanv\\.gradle\\daemon\\9.3.1\\com.fixit.app-main-55:\\layout\\fragment_home.xml"
     }
 ]

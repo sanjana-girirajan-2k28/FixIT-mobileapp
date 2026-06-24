@@ -20,16 +20,16 @@ public final class ItemDiagBinding implements ViewBinding {
   private final LinearLayout rootView;
 
   @NonNull
-  public final TextView label;
+  public final TextView diagLabel;
 
   @NonNull
-  public final TextView value;
+  public final TextView diagValue;
 
-  private ItemDiagBinding(@NonNull LinearLayout rootView, @NonNull TextView label,
-      @NonNull TextView value) {
+  private ItemDiagBinding(@NonNull LinearLayout rootView, @NonNull TextView diagLabel,
+      @NonNull TextView diagValue) {
     this.rootView = rootView;
-    this.label = label;
-    this.value = value;
+    this.diagLabel = diagLabel;
+    this.diagValue = diagValue;
   }
 
   @Override
@@ -59,19 +59,19 @@ public final class ItemDiagBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
-      id = R.id.label;
-      TextView label = ViewBindings.findChildViewById(rootView, id);
-      if (label == null) {
+      id = R.id.diagLabel;
+      TextView diagLabel = ViewBindings.findChildViewById(rootView, id);
+      if (diagLabel == null) {
         break missingId;
       }
 
-      id = R.id.value;
-      TextView value = ViewBindings.findChildViewById(rootView, id);
-      if (value == null) {
+      id = R.id.diagValue;
+      TextView diagValue = ViewBindings.findChildViewById(rootView, id);
+      if (diagValue == null) {
         break missingId;
       }
 
-      return new ItemDiagBinding((LinearLayout) rootView, label, value);
+      return new ItemDiagBinding((LinearLayout) rootView, diagLabel, diagValue);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));
